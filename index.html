@@ -1,0 +1,827 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Udaan</title>
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+    <!-- Font Awesome CDN -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.2/css/all.min.css">
+    <link rel="stylesheet" href="styles.css">
+</head>
+
+<body>
+
+    <!-- header -->
+    <header>
+        <div class="news-ticker">
+            <div class="latest-news">Latest News</div>
+            <marquee behavior="scroll" direction="left" scrollamount="5" class="scrolling-text">
+                Vedic Prabhat Udaan Online Degree Scholarship Support Programme | Applications open for JN Tata
+                Endowment Loan Scholarship 2025-26! Students across India who wish to pursue their postgraduate studies
+                abroad can apply till March 7, 2025.
+                Vedic Prabhat Udaan Online Degree Scholarship Support Programme | Applications open for JN Tata
+                Endowment Loan Scholarship 2025-26! Students across India who wish to pursue their postgraduate studies
+                abroad can apply till March 7, 2025.
+                Vedic Prabhat Udaan Online Degree Scholarship Support Programme | Applications open for JN Tata
+                Endowment Loan Scholarship 2025-26! Students across India who wish to pursue their postgraduate studies
+                abroad can apply till March 7, 2025.
+            </marquee>
+        </div>
+
+        <div class="alert-banner">
+            <strong><i class="bi bi-exclamation-triangle-fill"></i> ALERT:</strong> SCHOLARSHIP FRAUD PREVENTION!
+            PROTECT YOURSELF—Learn About Fraud Prevention FOR
+            ESSENTIAL GUIDELINES AND IMPORTANT DETAILS.
+        </div>
+    </header>
+    <!-- navbar -->
+    <nav class="navbar navbar-expand-lg">
+        <div class="d-flex mx-auto">
+            <!-- Logo -->
+            <a class="navbar-brand d-flex align-items-center" href="#">
+                <img src="img/logo.png" alt="Logo" class="logo">
+                <span class="brand-text">Vedic Prabhat Udaan</span>
+            </a>
+
+            <!-- Mobile Toggle Button -->
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <!-- Navbar Links -->
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav mx-auto">
+                    <li class="nav-item"><a class="nav-link" href="#">Student Services</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Scholarships</a></li>
+
+                    <!-- Dropdown: Study Material -->
+                    <!-- <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown">Study
+                            Material</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Material 1</a></li>
+                            <li><a class="dropdown-item" href="#">Material 2</a></li>
+                        </ul>
+                    </li> -->
+
+                    <!-- Dropdown: Scholarships -->
+                    <!-- <li class="nav-item dropdown">
+                        <a class="nav-link dropdown-toggle" href="#" role="button"
+                            data-bs-toggle="dropdown">Scholarships</a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">Scholarship 1</a></li>
+                            <li><a class="dropdown-item" href="#">Scholarship 2</a></li>
+                        </ul>
+                    </li> -->
+
+                    <li class="nav-item"><a class="nav-link" href="#">Career Guidance</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">About Us</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#"> Results </a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Become A Partner</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Education Loan Support</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Online Degrees</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Articles</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Contact US</a></li>
+                </ul>
+
+                <!-- Login/Register and Explore Button -->
+                <div class="d-flex align-items-center mx-3">
+                    <a onclick="openPopup()" href="#" class="login-register text-black text-decoration-none">Log in</a>
+                    <div class="popup-container" id="popupContainer">
+                        <div class="popup">
+                            <span class="close-btn" onclick="closePopup()">&times;</span>
+                            <div class="logo-pop">
+                                <img src="img/logo.png" alt="">
+                                <p>Vedic Prabhat Udaan</p>
+                            </div>
+                            <div class="popup-content">
+                                <div class="popup-left">
+                                    <img src="img/login-kid.png" alt="Popup Image">
+                                </div>
+                                <div class="popup-right">
+                                    <div class="google-signin"><a href="#"> <i class="fab fa-google"></i> <span
+                                                style="opacity: 0;">hi</span> Sign Up With Google </a></div>
+                                    <p style="text-align: center; margin: 10px 0;">Or Sign in with</p>
+                                    <!-- Tabs for Login -->
+                                    <div class="container">
+                                        <ul class="nav nav-tabs justify-content-center" id="loginTabs">
+                                            <li class="nav-item">
+                                                <a class="nav-link active" id="mobile-tab" data-bs-toggle="tab"
+                                                    href="#mobile">Mobile Number</a>
+                                            </li>
+                                            <li class="nav-item">
+                                                <a class="nav-link" id="email-tab" data-bs-toggle="tab"
+                                                    href="#email">Email ID</a>
+                                            </li>
+                                        </ul>
+
+                                        <div class="tab-content">
+                                            <!-- Mobile Number Login -->
+                                            <div class="tab-pane fade show active" id="mobile">
+                                                <div class="form-group mt-3">
+                                                    <input type="text" class="form-control" placeholder="Mobile No.">
+                                                </div>
+                                                <div class="form-group">
+                                                    <input type="password" class="form-control" placeholder="Password">
+                                                </div>
+                                                <div class="options d-flex justify-content-between">
+                                                    <label><input type="checkbox"> Remember Me</label>
+                                                    <a href="#" class="text-warning"
+                                                        style="text-decoration: none;">Forgot Password?</a>
+                                                </div>
+                                                <div class="form-group">
+                                                    <button class="btn btn-primary w-100">Login</button>
+                                                </div>
+                                                <p class="text-center mt-2">Not Registered Yet? <a href="#"
+                                                        class="text-warning">Create an account</a></p>
+                                            </div>
+
+                                            <!-- Email ID Login -->
+                                            <div class="tab-pane fade" id="email">
+                                                <div class="form-group mt-3">
+                                                    <input type="email" class="form-control" placeholder="Email ID">
+                                                </div>
+                                                <div class="form-group">
+                                                    <input type="password" class="form-control" placeholder="Password">
+                                                </div>
+                                                <div class="options d-flex justify-content-between">
+                                                    <label><input type="checkbox"> Remember Me</label>
+                                                    <a href="#" class="text-warning"
+                                                        style="text-decoration: none;">Forgot Password?</a>
+                                                </div>
+                                                <div class="form-group">
+                                                    <button class="btn btn-primary w-100">Login</button>
+                                                </div>
+                                                <p class="text-center mt-2">Not Registered Yet? <a href="#"
+                                                        class="text-warning">Create an account</a></p>
+                                            </div>
+                                        </div>
+                                    </div>
+
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+                <!-- Register Button -->
+                <a href="#" onclick="openPopup()" class="btn register-btn">Register</a>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <section class="hero-section">
+        <div class="container">
+            <div class="row align-items-center justify-content-between mt-3 mb-5">
+                <!-- Left Content -->
+                <div class="col-md-6 text-content mb-5">
+                    <h1 class="fw-bold">Vedic Prabhat Foundation</h1>
+                    <h2 class="fw-bold text-warning">100% Merit-Based <br> Scholarship Programme</h2>
+                    <p class="lead">Empowering Ambitions, Inspiring <br> Excellence: Your Path to Academic Success</p>
+                    <a href="#" class="btn-outline-warning">Apply Now</a>
+                </div>
+
+                <!-- Right Image -->
+                <div class="col-md-6 text-center position-relative">
+                    <img src="img/bada-chua2.png" alt="Students" class="img-fluid student-img">
+                    <!-- <img src="img/paper-plane.png" alt="Paper Plane" class="paper-plane"> -->
+                    <div class="paper-plane"><i class="bi bi-send"></i></div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Wave Effect -->
+        <div class="wave">
+            <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320">
+                <path fill="#fff" fill-opacity="1"
+                    d="M0,96L48,128C96,160,192,224,288,240C384,256,480,224,576,197.3C672,171,768,149,864,170.7C960,192,1056,256,1152,250.7C1248,245,1344,171,1392,133.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z">
+                </path>
+            </svg>
+        </div>
+    </section>
+
+    <div class="udaan-bg">
+        <!-- Search Bar -->
+        <div class="search-sec">
+            <div class="search-container">
+                <i class="fas fa-search icon"></i>
+                <input type="text" placeholder="Search scholarships and other education funding opportunities">
+            </div>
+        </div>
+
+        <!-- about section -->
+        <div class="container">
+            <div class="row about-section">
+                <div class="col-md-6 about-text">
+                    <h2><span>About Us</span></h2>
+                    <p>
+                        Our mission is to bridge the gap between ambition and access by simplifying the scholarship
+                        search process
+                        and providing valuable resources that guide students towards achieving their educational goals.
+                        At Vedic Prabhat Udaan, we believe every student deserves the chance to shine,
+                        regardless of their financial circumstances.
+                    </p>
+                    <a href="about-us.html" class="btn btn-custom">See More</a>
+                </div>
+                <div class="col-md-6 about-image position-relative">
+                    <img src="img/about-us.png" alt="Scholarship Student">
+                    <!-- <div class="badge top-left">55+ Exam Centre In UP.</div>
+                    <div class="badge bottom-right">Success Fully Done 40+ Exams</div> -->
+                </div>
+            </div>
+        </div>
+
+        <!-- mission vission -->
+        <section class="py-5">
+            <div class="d-flex justify-content-center py-1 mb-5 heads">
+                <h3><span class="text-secondary">Our </span> Mission & Vission</h3>
+                <img src="img/pencil.png" alt="">
+            </div>
+
+            <div class="container mt-4">
+                <div class="row justify-content-center">
+                    <div class="col-md-12">
+                        <div class="info-card">
+                            <div class="row align-items-center">
+                                <div class="col-md-2 text-center">
+                                    <img src="img/mission-icon.png" alt="Mission" class="info-icon">
+                                </div>
+                                <div class="col-md-10">
+                                    <h4 class="info-title">Mission</h4>
+                                    <p class="info-text">Our mission is to bridge the gap between ambition and access by
+                                        simplifying the scholarship search process and providing valuable resources that
+                                        guide students towards achieving their educational goals. At Vedic Prabhat
+                                        Udaan, we believe every student deserves the chance to shine, regardless of
+                                        their financial circumstances.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="col-md-12">
+                        <div class="info-card">
+                            <div class="row align-items-center">
+                                <div class="col-md-2 text-center">
+                                    <img src="img/vission-icon.png" alt="Vision" class="info-icon">
+                                </div>
+                                <div class="col-md-10">
+                                    <h4 class="info-title">Vision</h4>
+                                    <p class="info-text">Our vision is to bridge the gap between ambition and access by
+                                        simplifying the scholarship search process and providing valuable resources that
+                                        guide students towards achieving their educational goals. At Vedic Prabhat
+                                        Udaan, we believe every student deserves the chance to shine, regardless of
+                                        their financial circumstances.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Stats Section -->
+        <div class="container">
+            <div class="row text-center">
+                <div class="col-md-3 col-6 stat-box">
+                    <h5>Scholarships</h5>
+                    <p>1,500 +</p>
+                </div>
+                <div class="col-md-3 col-6 stat-box">
+                    <h5>Student Enrolled</h5>
+                    <p>2,00,000 +</p>
+                </div>
+                <div class="col-md-3 col-6 stat-box">
+                    <h5>Students Helped</h5>
+                    <p>5558</p>
+                </div>
+                <div class="col-md-3 col-6 stat-box">
+                    <h5>Fund Managed</h5>
+                    <p>₹100Cr</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Popular Scholarship Categories -->
+        <div class="container py-4">
+            <div class="d-flex justify-content-center py-1 mb-5 heads">
+                <h3><span class="text-secondary">Popular Scholarship </span> Categories</h3>
+                <img src="img/pencil.png" alt="">
+            </div>
+            <!-- <h2 class="section-title">Popular Scholarship <span>Categories</span> ✏️</h2>
+            <div class="underline"></div> -->
+
+            <div class="row g-5">
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-female category-icon"></i>
+                        <span class="category-text">For Girls</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-trophy category-icon"></i>
+                        <span class="category-text">Sports Talent</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-university category-icon"></i>
+                        <span class="category-text">College Level</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-user category-icon"></i>
+                        <span class="category-text">SC/ST/OBC/DNT</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-plane category-icon"></i>
+                        <span class="category-text">International</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-star category-icon"></i>
+                        <span class="category-text">Talent Based</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-users category-icon"></i>
+                        <span class="category-text">Minorities</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-medal category-icon"></i>
+                        <span class="category-text">Merit Based</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-school category-icon"></i>
+                        <span class="category-text">School Level</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- More Categories -->
+        <div class="container py-5">
+            <div class="d-flex justify-content-center py-1 mb-5 heads">
+                <h3><span class="text-secondary">More</span> Categories</h3>
+                <img src="img/pencil.png" alt="">
+            </div>
+            <!-- <h2 class="section-title">More <span class="highlight">Categories</span> ✏️</h2>
+            <div class="underline"></div> -->
+
+            <div class="row g-5">
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-landmark category-icon"></i>
+                        <span class="category-text">Education Loan</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-hand-holding-usd category-icon"></i>
+                        <span class="category-text">Student Funding Solution</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-headset category-icon"></i>
+                        <span class="category-text">Expert Talk Series</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-user-graduate category-icon"></i>
+                        <span class="category-text">Career Guidance</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-globe category-icon"></i>
+                        <span class="category-text">International Admission Guidance</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-graduation-cap category-icon"></i>
+                        <span class="category-text">Scholarship Services</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-school category-icon"></i>
+                        <span class="category-text">College Board</span>
+                    </a>
+                </div>
+                <div class="col-md-4 col-sm-6">
+                    <a href="#" class="category-box">
+                        <i class="fas fa-file-alt category-icon"></i>
+                        <span class="category-text">Scholarship Bulletins</span>
+                    </a>
+                </div>
+            </div>
+        </div>
+
+        <!-- Our Partners -->
+        <section class="partners-section">
+            <div class="container text-center">
+                <div class="d-flex justify-content-center py-1 mb-5 heads">
+                    <h3><span class="text-secondary">Our</span> Partners</h3>
+                    <img src="img/pencil.png" alt="">
+                </div>
+                <!-- <h2 class="section-title">
+                    <span class="gray-text">Our</span> <span class="black-text">Partners ✏️</span>
+                    <span class="underline"></span>
+                </h2> -->
+                <div class="slider">
+                    <div class="slide-track">
+                        <div class="slide">
+                            <img src="img/slide-logo1.png" class="partner-logo" alt="SBI Foundation">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo2.png" class="partner-logo" alt="LG">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo3.png" class="partner-logo" alt="Kotak Education Foundation">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo4.png" class="partner-logo" alt="HDFC Parivartan">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo5.png" class="partner-logo" alt="Mahindra Finance">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo6.png" class="partner-logo" alt="GSK">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo7.png" class="partner-logo" alt="Legrand">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo8.png" class="partner-logo" alt="Reliance Foundation">
+                        </div>
+                        <!-- Duplicate the slides to create a seamless loop -->
+                        <div class="slide">
+                            <img src="img/slide-logo1.png" class="partner-logo" alt="SBI Foundation">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo2.png" class="partner-logo" alt="LG">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo3.png" class="partner-logo" alt="Kotak Education Foundation">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo4.png" class="partner-logo" alt="HDFC Parivartan">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo5.png" class="partner-logo" alt="Mahindra Finance">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo6.png" class="partner-logo" alt="GSK">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo7.png" class="partner-logo" alt="Legrand">
+                        </div>
+                        <div class="slide">
+                            <img src="img/slide-logo8.png" class="partner-logo" alt="Reliance Foundation">
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Become Our Partners -->
+        <section class="partner-section">
+            <div class="container text-center">
+                <div class="d-flex justify-content-center py-1 mb-5 heads">
+                    <h3><span class="text-secondary">Become</span> Our Partners</h3>
+                    <img src="img/pencil.png" alt="">
+                </div>
+                <!-- <h2 class="section-title">
+                    <span class="gray-text">Become Our</span>
+                    <span class="black-text">Partners ✏️</span>
+                    <span class="underline"></span>
+                </h2> -->
+                <p class="partner-description">
+                    As a trusted partner of over 200+ esteemed corporates and foundations, Vedic Prabhat is dedicated to
+                    empowering students through education.
+                    Our comprehensive services include Scholarship Management Services (SMS) to streamline the
+                    scholarship process, a Scholar Tracking System (STS)
+                    for monitoring progress, personalized mentorship programs to guide your academic journey, and
+                    education loans with flexible terms to support
+                    your financial needs. Whatever your educational requirements, Buddy4Study is here to help you
+                    succeed at every step!
+                </p>
+                <a href="#" class="btn partner-btn text-white">Become a <strong>Partner</strong></a>
+            </div>
+        </section>
+
+        <!-- Steps To Follow For Getting A Scholarship -->
+        <section class="scholarship-section">
+            <div class="container text-center">
+                <div class="d-flex justify-content-center py-1 mb-5 heads">
+                    <h3><span class="text-secondary">Steps To Follow For Getting A</span> Scholarship</h3>
+                    <img src="img/pencil.png" alt="">
+                </div>
+                <!-- <h2 class="section-title">
+                    Steps To Follow For Getting A <span class="black-text">Scholarship ✏️</span>
+                    <span class="underline"></span>
+                </h2> -->
+                <div class="row justify-content-center align-items-center mt-4">
+                    <div class="col-md-4">
+                        <div class="step-card my-2">
+                            <img src="img/register-icon.png" alt="Register Icon" class="step-icon">
+                            <h4 class="step-title">Register and Create Your Profile on Udaan</h4>
+                            <p class="step-desc">
+                                Share a few quick details and register instantly! Unlock personalized loan options,
+                                expert guidance, and education support. Let’s get started!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative">
+                        <div class="dashed-line"></div>
+                        <div class="step-card my-2">
+                            <img src="img/search-icon.png" alt="Search Icon" class="step-icon">
+                            <h4 class="step-title">Search Scholarship</h4>
+                            <p class="step-desc">
+                                Sign up for personalized scholarship alerts tailored to your profile and never
+                                miss an opportunity that matches your qualifications and academic goals!
+                            </p>
+                        </div>
+                    </div>
+                    <div class="col-md-4 position-relative">
+                        <div class="dashed-line"></div>
+                        <div class="step-card my-2">
+                            <img src="img/apply-icon.png" alt="Apply Icon" class="step-icon">
+                            <h4 class="step-title">Apply for Scholarships</h4>
+                            <p class="step-desc">
+                                Explore over 10,000 scholarships tailored to your needs and eligibility. Whether
+                                merit-based, need-based, or field-specific, find options that match your academic
+                                goals and financial situation.
+                            </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Notice Board – For Students -->
+        <section class="notice-board-section">
+            <div class="container">
+                <div class="notice-board">
+                    <h4 class="notice-title">Notice Board – <span class="bold-text">For Students</span></h4>
+                    <div class="notice-content">
+                        <div class="notice-item">
+                            <span class="checkmark">✔️</span>
+                            <div>
+                                <p class="date">31 March, 2025</p>
+                                <p class="notice-text">
+                                    Apply to India’s top UGC-approved universities through Buddy4Study's Online Degree
+                                    Scholarship Support
+                                    Programme and get up to 15% scholarship on your first-semester fee.
+                                </p>
+                            </div>
+                        </div>
+                        <div class="notice-item">
+                            <span class="checkmark">✔️</span>
+                            <div>
+                                <p class="date">31 March, 2025</p>
+                                <p class="notice-text">
+                                    Applications are open for the SBIF Asha Scholarship Program for Overseas Education
+                                    2024-25! SC/ST students pursuing a master’s or above course (any year) at a premier
+                                    university/college outside India can apply by 31st March 2025.
+                                </p>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Student Feedback -->
+        <div class="feedback-container">
+            <div class="d-flex justify-content-center py-1 mb-5 heads">
+                <h3><span class="text-secondary">Student</span> Feedback</h3>
+                <img src="img/pencil.png" alt="">
+            </div>
+            <!-- <div class="feedback-title">Student <span>Feedback</span></div> -->
+            <div class="feed-card-container">
+                <div class="feedback-card">
+                    <img src="img/stu1.png" alt="Shuvam Mishra">
+                    <div>
+                        <h5>Shuvam Mishra</h5>
+                        <p>MCA Student</p>
+                        <p>We are dedicated to transforming dreams into reality by bridging</p>
+                        <div class="d-flex mx-3 gap-3">
+                            <div class="feedback-number">01</div>
+                            <div class="rating">
+                                <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feedback-card">
+                    <img src="img/stu1.png" alt="Jitendra Kumar">
+                    <div>
+                        <h5>Jitendra Kumar</h5>
+                        <p>B-Tech</p>
+                        <p>We are dedicated to transforming dreams into reality by bridging</p>
+                        <div class="d-flex">
+                            <div class="feedback-number">02</div>
+                            <div class="rating">
+                                <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+                <div class="feedback-card">
+                    <img src="img/stu1.png" alt="Amrit Panigrahy">
+                    <div>
+                        <h5>Amrit Panigrahy</h5>
+                        <p>B-Tech</p>
+                        <p>We are dedicated to transforming dreams into reality by bridging</p>
+                        <div class="d-flex">
+                            <div class="feedback-number">03</div>
+                            <div class="rating">
+                                <span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span><span>⭐</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="feedback-button">
+                <a href="#">More success stories</a>
+            </div>
+        </div>
+
+        <!-- Upcoming Exams -->
+        <div class="container text-center mt-5 py-5">
+            <div class="d-flex justify-content-center py-1 mb-5 heads">
+                <h3><span class="text-secondary">Featured</span> Scholarships</h3>
+                <img src="img/pencil.png" alt="">
+            </div>
+            <!-- <h2 class="section-title3">Featured Scholarships</h2> -->
+            <div class="d-flex justify-content-center flex-wrap ">
+                <div class="col-md-3">
+                    <div class="exam-card my-2">
+                        <h5>Scholarship Exam 1</h5>
+                        <div class="content">
+                            <p><b>Venue:</b> Abcd School</p>
+                            <p><b>Location:</b> Abcd School</p>
+                            <p><b>Date:</b> 12.02.25</p>
+                            <a href="#" class="know-more">Know More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="exam-card my-2">
+                        <h5>Scholarship Exam 1</h5>
+                        <div class="content">
+                            <p><b>Venue:</b> Abcd School</p>
+                            <p><b>Location:</b> Abcd School</p>
+                            <p><b>Date:</b> 12.02.25</p>
+                            <a href="#" class="know-more">Know More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="exam-card my-2">
+                        <h5>Scholarship Exam 1</h5>
+                        <div class="content">
+                            <p><b>Venue:</b> Abcd School</p>
+                            <p><b>Location:</b> Abcd School</p>
+                            <p><b>Date:</b> 12.02.25</p>
+                            <a href="#" class="know-more">Know More</a>
+                        </div>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <div class="exam-card my-2">
+                        <h5>Scholarship Exam 1</h5>
+                        <div class="content">
+                            <p><b>Venue:</b> Abcd School</p>
+                            <p><b>Location:</b> Abcd School</p>
+                            <p><b>Date:</b> 12.02.25</p>
+                            <a href="#" class="know-more">Know More</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="mt-4 text-center">
+                <a href="#" class="explore-btn">Explore all</a>
+            </div>
+        </div>
+    </div>
+
+    <!-- footer -->
+    <footer class="footer">
+        <div class="container">
+            <div class="row">
+                <div class="col-md-3">
+                    <h5>State wise Scholarships</h5>
+                    <ul>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships of Uttar Pradesh</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships of Maharashtra</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships of Bihar</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships of West Bengal</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Current Class Scholarships</h5>
+                    <ul>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships for Class 1 to 10</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships for Class 11, 12</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships for Graduation</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships for
+                                Post-Graduation</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Type Based Scholarships</h5>
+                    <ul>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships based on Merit</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships based on Means</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships for Minorities</a>
+                        </li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Top Scholarships based on Talent</a>
+                        </li>
+                    </ul>
+                </div>
+                <div class="col-md-3 text-white">
+                    <h5>Contact Us</h5>
+                    <ul class="contact-info">
+                        <li><i class="bi bi-telephone"></i> +91 9438601300</li>
+                        <li><i class="bi bi-envelope"></i> xyzjndksdfh@gmail.com</li>
+                        <li><i class="bi bi-geo-alt"></i> India, Naya Chowk, Balliya</li>
+                    </ul>
+                </div>
+            </div>
+            <div class="row mt-4">
+                <div class="col-md-3">
+                    <h5>About Us</h5>
+                    <ul>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Our Team</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Career Guidance</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Support & FAQs</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Scholarship Policy</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Explore Partnerships</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Terms & Conditions</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Scholarship Policy</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3">
+                    <h5>Other Links</h5>
+                    <ul>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Apply Card</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> List of Institutions</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> Check Eligibility</a></li>
+                        <li><a href="#"><i class="bi bi-arrow-right-circle"></i> View Your Code</a></li>
+                    </ul>
+                </div>
+                <div class="col-md-3 text-center">
+                    <h5>Download App</h5>
+                    <div class="d-flex flex-column align-items-center">
+                        <img src="img/logo.png" alt="App Logo" width="80">
+                        <button class="btn btn-light mt-2 w-50">Download</button>
+                    </div>
+                </div>
+                <div class="col-md-3">
+                    <h5>Stay Updated!</h5>
+                    <p class="text-white">Get updates on the latest scholarship opportunities.</p>
+                    <div class="newsletter d-flex">
+                        <input type="text" placeholder="Sign up for our newsletter">
+                        <button class="text-white"><i class="bi bi-arrow-right-circle"></i></button>
+                    </div>
+                </div>
+            </div>
+            <div class="footer-bottom text-white mt-4">
+                <p>Fraud Prevention | Terms & Conditions | Privacy Policy | Refund Policy | Disclaimer</p>
+                <p>Udaan Scholarship Portal &copy; 2025, All Rights Reserved</p>
+            </div>
+        </div>
+    </footer>
+
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>

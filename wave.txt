@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0099ff" fill-opacity="1" d="M0,128L34.3,117.3C68.6,107,137,85,206,96C274.3,107,343,149,411,176C480,203,549,213,617,197.3C685.7,181,754,139,823,144C891.4,149,960,203,1029,224C1097.1,245,1166,235,1234,192C1302.9,149,1371,75,1406,37.3L1440,0L1440,320L1405.7,320C1371.4,320,1303,320,1234,320C1165.7,320,1097,320,1029,320C960,320,891,320,823,320C754.3,320,686,320,617,320C548.6,320,480,320,411,320C342.9,320,274,320,206,320C137.1,320,69,320,34,320L0,320Z"></path></svg>
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1440 320"><path fill="#0099ff" fill-opacity="1" d="M0,96L48,128C96,160,192,224,288,240C384,256,480,224,576,197.3C672,171,768,149,864,170.7C960,192,1056,256,1152,250.7C1248,245,1344,171,1392,133.3L1440,96L1440,320L1392,320C1344,320,1248,320,1152,320C1056,320,960,320,864,320C768,320,672,320,576,320C480,320,384,320,288,320C192,320,96,320,48,320L0,320Z"></path></svg>
+
+<!-- Login/Register and Explore Button -->
+                <div class="d-flex align-items-center gap-1">
+                    <a onclick="openPopup()" href="#" class="login-register text-black text-decoration-none">Log in | Register</a>
+                    <div class="popup-container" id="popupContainer">
+                        <div class="popup">
+                            <span class="close-btn" onclick="closePopup()">&times;</span>
+                            <div class="popup-content">
+                                <div class="popup-left">
+                                    <img src="img/chua.png" alt="Popup Image">
+                                </div>
+                                <div class="popup-right">
+                                    <div class="logo">Vedic Prabhat Udaan</div>
+                                    <div class="google-signin"> <i class="fab fa-google"></i> Sign Up With Google</div>
+                                    <p style="text-align: center; margin: 10px 0;">Or Sign in with</p>
+                                    <div class="form-group">
+                                        <input type="text" placeholder="Mobile No.">
+                                    </div>
+                                    <div class="form-group">
+                                        <input type="password" placeholder="Password">
+                                    </div>
+                                    <div class="options">
+                                        <label><input type="checkbox"> Remember Me</label>
+                                        <a href="#" style="color: yellow;">Forgot Password?</a>
+                                    </div>
+                                    <div class="form-group">
+                                        <button>Login</button>
+                                    </div>
+                                    <p style="text-align: center;">Not Registered Yet? <a href="#" style="color: yellow;">Create an account</a></p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+                    
+                </div>

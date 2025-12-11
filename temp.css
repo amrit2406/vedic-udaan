@@ -1,0 +1,45 @@
+/* student-register.html */
+.student-bg{
+    background: url(img/student-bg.png);
+    background-position: center top;
+    background-size: cover;
+}
+.form-container2 {
+    background: linear-gradient(to bottom, #FFF5C3, #FFA500);
+    padding: 30px;
+    border-radius: 10px;
+    max-width: 900px;
+    margin: auto;
+    box-shadow: 0px 4px 10px rgba(0, 0, 0, 0.1);
+    border: 10px solid #EFEFEF;
+}
+.form-container2 input,
+.form-container2 select {
+    border-color: #f7d046;
+    border-radius: 5px;
+    padding: 8px;
+}
+.upload-btn {
+    display: flex;
+    align-items: center;
+    gap: 5px;
+    background: none;
+    border: none;
+    color: #000;
+    font-weight: bold;
+    cursor: pointer;
+}
+.submit-btn {
+    text-decoration: none;
+    background: linear-gradient(0deg, rgba(255, 243, 157, 1) 14%, rgba(255, 255, 255, 1) 92%);
+    padding: 10px 20px;
+    font-size: 18px;
+    color: black;
+    border-radius: 5px;
+    cursor: pointer;
+}
+.form-container2 input:focus, .form-container2 select:focus {
+    border-color: #fff200 !important; /* Bootstrap Primary Blue */
+    box-shadow: 0 0 5px #fff200 !important;
+    outline: none !important;
+}
